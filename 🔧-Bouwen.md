@@ -46,6 +46,7 @@ function filterThreads(searchTerm) {
 Zie hieronder een stukje code dat de vragen op de `server-side` filtered:
 
 ```js
+// Form actions
 export const actions = {
   search: async ({ request }) => {
     const formData = await request.formData();
