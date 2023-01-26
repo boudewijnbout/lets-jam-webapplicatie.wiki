@@ -12,3 +12,8 @@ Uit deze test bleek dat mijn familieleden de desktop versie goed overzichtelijk 
 
 ## 🗼 Lighthouse
 
+<img width="700" alt="Scherm­afbeelding 2023-01-26 om 21 58 31" src="https://user-images.githubusercontent.com/45170095/214949183-f1cf3f24-130f-4f2c-adc7-9a966eecbd31.png">
+
+**Resultaat**
+
+In ligthouse is er nog verbetering zichtbaar op het gebied van performance, maar dit komt vooral omdat vanuit de `Discord API` verschillende grote verzoeken gedaan moeten worden die allemaal op de overzichtspagina getoond moeten worden. Dit zorgt ervoor dat de `Largest Contentful Paint (LCP)` ietwat langzaam is.
