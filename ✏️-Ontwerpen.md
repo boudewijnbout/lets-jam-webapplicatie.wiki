@@ -44,3 +44,7 @@ In deze versie wou ik expres andere kleuren gebruiken, omdat versie een als somb
 <hr>
 
 <img width="700" alt="Scherm­afbeelding 2023-01-26 om 20 39 47" src="https://user-images.githubusercontent.com/45170095/214933627-d1aa1c53-db06-4ce0-bbc1-f6a9be4a374e.png">
+
+### Versie 3
+
+In versie drie lag voor mij de focus voornamelijk op het combineren van elementen uit versie een en twee die ik goed vond en waar mede-studenten positief op hadden gereageerd. Verder had ik nog twee elementen toegevoegd die lieten zien hoeveel gestelde vragen er waren en hoeveel reacties er in totaal waren. Tot slot heb ik in deze versie de vragen kaartjes een complete make-over gegeven en heb ik de filter `radio buttons` vervangen met `rangesliders`.
