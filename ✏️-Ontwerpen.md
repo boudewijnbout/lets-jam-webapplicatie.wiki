@@ -8,3 +8,6 @@ Overzichtspagina waarop alle vragen te zien zijn. Deze pagina bied ook de mogeli
 
 Deze versie van de overzichtspagina heeft ook pagination om door de vragen te navigeren, omdat anders de lijst met vragen naarmate er meer vragen komen te lang zal gaan worden.
 
+<img width="700" alt="Scherm­afbeelding 2023-01-26 om 20 23 24" src="https://user-images.githubusercontent.com/45170095/214930258-9478b9ec-4915-40b6-98b7-b601d3ae18ad.png">
+
+
