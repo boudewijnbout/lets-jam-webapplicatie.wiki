@@ -23,6 +23,8 @@ De verschillen tussen versie een en twee zitten voornamelijk in de drie koloms `
 
 <img width="700" alt="Scherm­afbeelding 2023-01-26 om 20 28 14" src="https://user-images.githubusercontent.com/45170095/214931346-1f403d71-4d49-4678-92eb-3379518021a5.png">
 
+
+**Mobiele schetsen**
 <img width="200" alt="Scherm­afbeelding 2023-01-26 om 20 31 16" src="https://user-images.githubusercontent.com/45170095/214931982-9efc178c-b905-4de0-8d89-5b24d0411022.png">
 
 <img width="200" alt="Scherm­afbeelding 2023-01-26 om 20 32 38" src="https://user-images.githubusercontent.com/45170095/214932280-bd9c81a4-e9f6-4554-bbb8-1dfe7a0e9a89.png">
