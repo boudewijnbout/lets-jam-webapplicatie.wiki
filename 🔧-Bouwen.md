@@ -9,7 +9,7 @@ Zoals altijd begon ik boven aan de overzichtspagina met het bouwen van de applic
 
 Het maken van de hero stelde niet heel veel voor. Het was een simpele html `section` met daarin tekst. Ik was met dit component dan ook niet lang bezig. Ik heb wel even gepuzzeld met de goede marges vinden, omdat de marges van mijn ontwerp niet direct goed toepasbaar waren op de daadwerkelijke web versie van de applicatie.
 
-##❓Vragen overzicht
+## ❓ Vragen overzicht
 
 Het overzicht van alle vragen was voor mij een van de grootste uitdagingen binnen dit project. Dit kwam omdat de gegevens van de vragen uit de `Discord API` moest komen en dit erg veel werk, omdat ik de vragen, categorieën en makers van een vraag allemaal apart uit de API moest halen. Vervolgens moest ik de data allemaal met elkaar vergelijken om de juiste data bij de juiste vragen te krijgen. Dit was erg veel werk, maar is mij achteraf met hulp van Justus en Daan wel gelukt!
 
