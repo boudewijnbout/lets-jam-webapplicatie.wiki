@@ -2,7 +2,7 @@
 
 <img width="700" alt="Scherm­afbeelding 2023-01-26 om 20 16 35" src="https://user-images.githubusercontent.com/45170095/214928799-d2043e99-64ba-4faa-9010-06d7a165c783.png">
 
-**Versie 1**
+### Versie 1
 
 Overzichtspagina waarop alle vragen te zien zijn. Deze pagina bied ook de mogelijkheid om te zoeken, filteren en sorteren. Op deze overzichtspagina is ook de discord widget verwerkt, in deze versie heeft de discord widget een `fixed` positie.
 
