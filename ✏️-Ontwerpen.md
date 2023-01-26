@@ -25,3 +25,4 @@ De verschillen tussen versie een en twee zitten voornamelijk in de drie koloms `
 
 ### Versie 1
 
+Deze schets is de eerste digitale uitwerking die ik tijdens het schetsen van de applicatie heb gemaakt. Ik persoonlijk vond de eerste opzet niet slecht, maar dit ontwerp was erg somber qua kleurgebruik en was over het algemeen een ietwat saai ogend ontwerp. Dit was ook de feedback die ik van meerdere docenten en mede-studenten te horen kreeg.
