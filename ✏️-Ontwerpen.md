@@ -37,8 +37,10 @@ Deze schets is de eerste digitale uitwerking die ik tijdens het schetsen van de 
 
 <img width="200" alt="Scherm­afbeelding 2023-01-26 om 20 38 56" src="https://user-images.githubusercontent.com/45170095/214933479-a901c7e4-bb64-4ebe-a504-8078dbf28814.png">
 
-
 ### Versie 2
 
 In deze versie wou ik expres andere kleuren gebruiken, omdat versie een als somber werd ervaren wilde ik graag kijken hoe er op deze kleuren gereageerd zou worden. Verder heb ik in deze versie de derde kolom toegevoegd met algemene informatie over de applicatie en de mogelijkheid om een vraag toe te voegen. 
 
+<hr>
+
+<img width="700" alt="Scherm­afbeelding 2023-01-26 om 20 39 47" src="https://user-images.githubusercontent.com/45170095/214933627-d1aa1c53-db06-4ce0-bbc1-f6a9be4a374e.png">
