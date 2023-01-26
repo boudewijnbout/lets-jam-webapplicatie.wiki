@@ -1,1 +1,14 @@
-.
+Voor het testen van mijn project heb ik een aantal manieren gebruikt. Deze manieren waren: de keyboard test, testen met echte mensen en geautomatiseerd testen met lighthouse.
+
+## ⌨️ Keyboard test
+
+De keyboard test heb ik uitgevoerd op mijn applicatie door met mijn `Tab` toets over de overzichtspagina heen te navigeren. Tijdens het gebruiken van mijn tab toets keek ik dan of er een logische volgorde zat in de geselecteerde elementen en of alle elementen die geselecteerd moesten kunnen worden ook daadwerkelijk geselecteerd konden worden. Ik had tijdens het maken van mijn overzichtspagina pagina rekening gehouden met het gebruiken van een toetsenbord om te navigeren, maar er was alsnog één bug in mijn applicatie. Ik had namelijk een custom checkbox gemaakt, maar hierdoor was deze niet meer met de tab toets te selecteren. Helaas heb ik geen tijd meer gehad om dit op te lossen.
+
+## 🙋 User test
+
+Voor het testen met echte mensen heb ik tijdens mijn verjaardagsfeest op woensdag avond een aantal van mijn familieleden gevraagd om mijn applicatie te testen op een aantal verschillende cases, bijvoorbeeld: zoek een bepaalde vraag, probeer te filteren op `css` vragen en probeer de zelfde handelingen ook op een mobiel apparaat.
+
+Uit deze test bleek dat mijn familieleden de desktop versie goed overzichtelijk vonden en alle test cases goed konden uitvoeren, alleen op een mobiel was dit anders, namelijk omdat er een stuk minder ruimte is, maar wel de zoekbalk, filter en sorteren verwerkt waren. Sommige van mijn familieleden vonden dit ietwat onoverzichtelijk en lastig te gebruiken.
+
+## 🗼 Lighthouse
+
