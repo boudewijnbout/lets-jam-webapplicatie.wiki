@@ -25,11 +25,14 @@ De verschillen tussen versie een en twee zitten voornamelijk in de drie koloms `
 
 <img width="200" alt="Scherm­afbeelding 2023-01-26 om 20 31 16" src="https://user-images.githubusercontent.com/45170095/214931982-9efc178c-b905-4de0-8d89-5b24d0411022.png">
 
+<img width="200" alt="Scherm­afbeelding 2023-01-26 om 20 32 38" src="https://user-images.githubusercontent.com/45170095/214932280-bd9c81a4-e9f6-4554-bbb8-1dfe7a0e9a89.png">
+
 
 ### Versie 1
 
 Deze schets is de eerste digitale uitwerking die ik tijdens het schetsen van de applicatie heb gemaakt. Ik persoonlijk vond de eerste opzet niet slecht, maar dit ontwerp was erg somber qua kleurgebruik en was over het algemeen een ietwat saai ogend ontwerp. Dit was ook de feedback die ik van meerdere docenten en mede-studenten te horen kreeg.
 
 <hr>
+
 
 
