@@ -14,6 +14,14 @@ Uit deze test bleek dat mijn familieleden de desktop versie goed overzichtelijk 
 
 <img width="800" alt="Scherm­afbeelding 2023-01-26 om 21 58 31" src="https://user-images.githubusercontent.com/45170095/214949183-f1cf3f24-130f-4f2c-adc7-9a966eecbd31.png">
 
-**Resultaat**
+**Resultaat performance**
 
 In ligthouse is er nog verbetering zichtbaar op het gebied van performance, maar dit komt vooral omdat vanuit de `Discord API` verschillende grote verzoeken gedaan moeten worden die allemaal op de overzichtspagina getoond moeten worden. Dit zorgt ervoor dat de `Largest Contentful Paint (LCP)` ietwat langzaam is.
+
+<hr>
+
+<img width="800" alt="Scherm­afbeelding 2023-01-26 om 22 02 44" src="https://user-images.githubusercontent.com/45170095/214949883-23f9ef26-ced5-4bcc-8f95-4672e16088e9.png">
+
+**Resultaat toegankelijkheid**
+
+De toegankelijkheid van mijn applicatie had echt een stuk beter gekund. De lage score komt voor het grootste gedeelte, omdat de door mij gekozen blauwe kleur niet genoeg contrast bied op wit. Verder mist er ook een `label` element bij de zelfgemaakte `rangeslider` in het filter component. Dit zijn gelukkig wel zaken die snel opgelost kunnen worden, maar hier had ik helaas geen tijd meer voor.
