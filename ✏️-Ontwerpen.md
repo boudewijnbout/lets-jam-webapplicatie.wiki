@@ -10,4 +10,10 @@ Deze versie van de overzichtspagina heeft ook pagination om door de vragen te na
 
 <img width="700" alt="Scherm­afbeelding 2023-01-26 om 20 23 24" src="https://user-images.githubusercontent.com/45170095/214930258-9478b9ec-4915-40b6-98b7-b601d3ae18ad.png">
 
+### Versie 2
+
+Overzichtspagina waarop alle vragen te zien zijn. Deze pagina bied ook de mogelijkheid om te zoeken, filteren en sorteren. In deze schets variatie is ook de discord widget verwerkt, alleen heeft de widget in deze versie geen `fixed` positie meer. Deze versie heeft ook de pagination die op de eerste versie ook al was verwerkt.
+
+De verschillen tussen versie een en twee zitten voornamelijk in de drie koloms `lay-out` en de andere manier waarop de vragen worden gepresenteerd.
+
 
