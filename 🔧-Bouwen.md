@@ -56,7 +56,7 @@ export const actions = {
 };
 ```
 
-### ✅ Checkbox filter
+## ✅ Checkbox filter
 
 Dit was ook een functionaliteit die ik erg lastig vond om te maken. Bij deze functionaliteit heb ik direct Daan om hulp gevraagd, omdat ik echt geen idee had hoe ik een taak als deze op moest lossen. Samen met Daan hebben wij de code geschreven die de waardes van de geselecteerde checkboxes ophaalt en in een store stopt, zodat deze later gebruikt kan worden om de vragen te filteren.
 
@@ -75,4 +75,20 @@ function setChecked(e) {
      });
   }
 }
+```
+
+Zie hieronder een stukje code dat de vragen filtert met dezelfde categorie als de categorie als die van de checkbox:
+
+```js
+// Checkbox filter
+$: threadsF = $checkboxes.length
+  ? $filteredThreads.filter((thread) => {
+    const hasEmoji = thread.emoji.filter((emoji) =>
+      $checkboxes.includes(emoji.name)
+    );
+    if (hasEmoji.length) {
+        return thread;
+    }
+})
+: $filteredThreads;
 ```
