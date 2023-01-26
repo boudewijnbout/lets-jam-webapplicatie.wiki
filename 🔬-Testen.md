@@ -12,7 +12,7 @@ Uit deze test bleek dat mijn familieleden de desktop versie goed overzichtelijk 
 
 ## 🗼 Lighthouse
 
-<img width="700" alt="Scherm­afbeelding 2023-01-26 om 21 58 31" src="https://user-images.githubusercontent.com/45170095/214949183-f1cf3f24-130f-4f2c-adc7-9a966eecbd31.png">
+<img width="800" alt="Scherm­afbeelding 2023-01-26 om 21 58 31" src="https://user-images.githubusercontent.com/45170095/214949183-f1cf3f24-130f-4f2c-adc7-9a966eecbd31.png">
 
 **Resultaat**
 
