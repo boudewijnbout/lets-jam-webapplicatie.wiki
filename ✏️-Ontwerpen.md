@@ -16,8 +16,7 @@ Deze versie van de overzichtspagina heeft ook pagination om door de vragen te na
 
 Overzichtspagina waarop alle vragen te zien zijn. Deze pagina bied ook de mogelijkheid om te zoeken, filteren en sorteren. In deze schets variatie is ook de discord widget verwerkt, alleen heeft de widget in deze versie geen `fixed` positie meer. Deze versie heeft ook de pagination die op de eerste versie ook al was verwerkt.
 
-De verschillen tussen versie een en twee zitten voornamelijk in de drie koloms `lay-out` en de andere manier waarop de vragen worden gepresenteerd.
-
+De verschillen tussen versie een en twee zitten voornamelijk in de drie koloms `lay-out` en de andere manier waarop de vragen worden gepresenteerd. Dit bied de eindgebruiker iets meer informatie over de pagina waarop hij/zij zich bevind.
 
 ## 💻 Digitale schetsen
 
@@ -29,7 +28,7 @@ De verschillen tussen versie een en twee zitten voornamelijk in de drie koloms `
 
 ### Versie 1
 
-Deze schets is de eerste digitale uitwerking die ik tijdens het schetsen van de applicatie heb gemaakt. Ik persoonlijk vond de eerste opzet niet slecht, maar dit ontwerp was erg somber qua kleurgebruik en was over het algemeen een ietwat saai ogend ontwerp. Dit was ook de feedback die ik van meerdere docenten en mede-studenten te horen kreeg.
+Deze schets is de eerste digitale uitwerking die ik tijdens het schetsen van de applicatie heb gemaakt. Ik persoonlijk vond de eerste opzet niet slecht, maar dit ontwerp was erg somber qua kleurgebruik en was over het algemeen een ietwat saai ogend ontwerp. Dit was ook de feedback die ik van meerdere docenten en mede-studenten te horen kreeg. Deze variatie heeft daarentegen wel een strak uiterlijk en is overzichtelijk en makkelijk in de gebruik voor de eindgebruiker iets wat tijdens dit project erg belangrijk was.
 
 <hr>
 
@@ -39,7 +38,7 @@ Deze schets is de eerste digitale uitwerking die ik tijdens het schetsen van de 
 
 ### Versie 2
 
-In deze versie wou ik expres andere kleuren gebruiken, omdat versie een als somber werd ervaren wilde ik graag kijken hoe er op deze kleuren gereageerd zou worden. Verder heb ik in deze versie de derde kolom toegevoegd met algemene informatie over de applicatie en de mogelijkheid om een vraag toe te voegen. 
+In deze versie wou ik expres andere kleuren gebruiken, omdat versie een als somber werd ervaren wilde ik graag kijken hoe er op deze kleuren gereageerd zou worden. Verder heb ik in deze versie de derde kolom toegevoegd met algemene informatie over de applicatie en de mogelijkheid om een vraag toe te voegen. Door het gebruik van de derde kolom is er ruimte ontstaan waarin algemene informatie over de pagina kan worden getoond aan de eindgebruiker.
 
 <hr>
 
