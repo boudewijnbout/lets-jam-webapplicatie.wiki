@@ -56,6 +56,8 @@ export const actions = {
 };
 ```
 
+Doordat ik logica heb geschreven die de zoekbalk afhandeling regelt op de client-side en server-side heb ik als het ware meerdere lagen gecreeerd van logica die de zoekbalk kan gebruiken. In iedergeval word altijd de bovenstaande server-side code gebruikt voor de afhandeling van de zoekbalk. Als er client-side JavaScript aanwezig is word de afhandeling overgenomen door de bovenstaande client-side code. Door mijn code op deze manier te schrijven heb ik nu een zoekbalk gemaakt die altijd werkt, ongeacht of JavaScript aan of uit staat.
+
 ## ✅ Checkbox filter
 
 Dit was ook een functionaliteit die ik erg lastig vond om te maken. Bij deze functionaliteit heb ik direct Daan om hulp gevraagd, omdat ik echt geen idee had hoe ik een taak als deze op moest lossen. Samen met Daan hebben wij de code geschreven die de waardes van de geselecteerde checkboxes ophaalt en in een store stopt, zodat deze later gebruikt kan worden om de vragen te filteren.
