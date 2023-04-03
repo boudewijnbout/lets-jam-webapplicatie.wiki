@@ -94,3 +94,5 @@ $: threadsF = $checkboxes.length
 })
 : $filteredThreads;
 ```
+
+Doordat ik logica heb geschreven die de checkbox filter afhandeling regelt op de client-side en server-side heb ik als het ware meerdere lagen gecreeerd van logica die de checkbox filter kan gebruiken. In iedergeval word altijd de bovenstaande server-side code gebruikt voor de afhandeling van de checkbox filter. Als er client-side JavaScript aanwezig is word de afhandeling overgenomen door de bovenstaande client-side code. Door mijn code op deze manier te schrijven heb ik nu een checkbox filter gemaakt die altijd werkt, ongeacht of JavaScript aan of uit staat.
