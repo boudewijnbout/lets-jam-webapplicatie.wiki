@@ -34,7 +34,7 @@ Overzichtspagina waarop alle vragen te zien zijn. Deze pagina bied ook de mogeli
 
 De verschillen tussen versie een en twee zitten voornamelijk in de drie koloms `lay-out` en de andere manier waarop de vragen worden gepresenteerd. Dit bied de eindgebruiker iets meer informatie over de pagina waarop hij/zij zich bevind.
 
-** 💻 Digitale schetsen**
+**💻 Digitale schetsen**
 
 <img width="700" alt="Scherm­afbeelding 2023-01-26 om 20 28 14" src="https://user-images.githubusercontent.com/45170095/214931346-1f403d71-4d49-4678-92eb-3379518021a5.png">
 
