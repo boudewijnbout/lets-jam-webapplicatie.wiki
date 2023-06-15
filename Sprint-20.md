@@ -18,3 +18,4 @@ In deze laatste sprint heb ik geprobeerd om FDND Stack zoveel mogelijk naar een 
 
 ### 💻 Figma prototypes
 
+<img width="800" alt="image" src="https://github.com/boudewijnbout/lets-jam-webapplicatie/assets/45170095/2a34bc8b-22cd-41da-9426-ed5a932e5661">
