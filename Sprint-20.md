@@ -93,4 +93,89 @@ Om het inloggen werkend te krijgen heb ik een aantal nieuwe routes gemaakt die n
 
 - `/callback`
 
-> 
+> De functie van deze route is de data ophalen vanuit de URL van de `/auth` route en deze meesturen in een `POST` request naar de discord api. Vervolgens word de access token en refresh token die terugkomen vanuit deze POST request opgeslagen in de cookies van een eindgebruiker zijn browser.
+
+- `/refresh`
+
+> De functie van deze route is kijken of de cookies uit de vorige route bestaan in de browser, als dat zo is word de eindgebruiker gewoon doorgestuurd naar de overzichtspagina, maar als dit niet zo is dan word er opnieuw net zoals in de vorige route een POST request gestuurd die via de discord api een nieuwe refresh en access token genereerd en teruggeeft. Deze tokens worden dan beide weer in de cookies van de eindgebruiker zijn browser opgeslagen.
+
+- `/signout`
+
+> De functie van deze route is niets meer dan het legen van een eindgebruiker zijn cookies (als hij wil uitloggen). Als een eindgebruiker deze route gebruikt worden de waardes van beide cookies geleegd en word het `user` object ook leeggemaakt, waardoor een eindgebruiker niet meer is ingelogd.
+
+Los van de routes was er nog één heel belangrijk element wat nodig was om de authenticatie via discord werkend te krijgen: een custom hook. Ik heb in JavaScript een custom SvelteKit hook geschreven die bij elke pagina refresh kijkt welke cookies er in de browser zijn gezet en aan de hand hiervan een nieuwe access token maakt (als er een refresh token cookie is). Als beide cookies aanwezig zijn dan word er een user object gemaakt. Hierin staan de naam, foto en id van de user en deze kunnen gebruikt worden in de verschillende pagina's en componenten van de applicatie.
+
+Zie hier de code van de hook:
+
+```js
+const DISCORD_API_URL = import.meta.env.VITE_DISCORD_API_URL;
+const HOST = import.meta.env.VITE_HOST;
+
+import { redirect } from "@sveltejs/kit";
+
+export async function handle({ event, resolve }) {
+    const request = event.request;
+    const refreshToken = event.cookies.get('disco_refresh_token')
+    const accessToken = event.cookies.get('disco_access_token')
+
+    // if only refresh token is found, then access token has expired. perform a refresh on it.
+    if (refreshToken && !accessToken) {
+        const discord_request = await fetch(`${HOST}/api/refresh?code=${refreshToken}`);
+
+        const discord_response = await discord_request.json();
+
+        if (discord_response.disco_access_token) {
+
+            const request = await fetch(`${DISCORD_API_URL}/users/@me`, {
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Authorization': `Bearer ${discord_response.disco_access_token}`
+                }
+            });
+
+            //returns a discord user if JWT was valid
+            const response = await request.json();
+
+            if (response.id) {
+                const user = {
+                    id: response.id,
+                    username: response.username
+                };
+
+                return {
+                    user: user,
+                }
+            }
+        }
+
+        return redirect(302, "/");
+    }
+
+    if (accessToken) {
+        const request = await fetch(`${DISCORD_API_URL}/users/@me`, {
+            headers: {
+                'Content-Type': 'application/json',
+                'Authorization': `Bearer ${accessToken}`
+            }
+        });
+
+        // returns a discord user if JWT was valid
+        const response = await request.json();
+        
+        if (response.id) {
+            const user = {
+                id: response.id,
+                username: response.username,
+                avatar: response.avatar,
+            };
+
+            event.locals.user = user
+            const rs = await resolve(event)
+            return rs
+        }
+    }
+
+    const defaultResponse = await resolve(event)
+    return defaultResponse;
+}
+```
