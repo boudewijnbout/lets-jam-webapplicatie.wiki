@@ -180,6 +180,8 @@ export async function handle({ event, resolve }) {
 }
 ```
 
+<hr>
+
 ### 🎴 Detailpagina
 
 Het bouwen van de detailpagina deze sprint was niet ontzettend moeilijk. Ik maakte hiervoor een dynamische route aan in SvelteKit. Hierdoor kon ik aan de hand van een `id` de data van de geselecteerde vraag op de overzichtspagina ophalen. Toen ik deze data eenmaal had kon ik deze renderen en hoefde ik alleen nog maar wat CSS te schrijven om detailpagina vorm te geven.
@@ -282,3 +284,14 @@ Zie hier de code van de detailpagina:
 </style>
 ```
 
+<hr>
+
+## 📤 Integreren
+
+Het integreren van dit project betekende in deze sprint dat ik mijn project moest plaatsen op de `stack` branch van de FDND Agency GitHub repository. Om dit te doen hoefde ik alleen maar een git `remote` toe te voegen aan mijn lokale project en hierna kon ik mijn project publiceren op de stack branch.
+
+<hr>
+
+## 🔬 Testen
+
+Het testen van mijn applicatie in deze sprint stelde niet heel veel voor en nam dus ook niet onwijs veel tijd in beslag. Dit kwam omdat 99% van mijn code hergebruikt was vanuit deze vorige sprints en ik dus al wist dat een groot gedeelte van mijn code goed geschreven was. Wel heb ik tijdens het maken van de discord login functionaliteit veel getest tijdens het ontwikkelen op bugs en andere problemen. Tijdens het bouwen van de detailpagina heb ik ook wel getest, maar dit was meer tijdens het responsive maken van de detailpagina om te kijken of alles er goed uit zag op verschillende apparaten.
