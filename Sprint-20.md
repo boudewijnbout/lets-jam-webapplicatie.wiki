@@ -17,6 +17,7 @@ In deze laatste sprint heb ik geprobeerd om FDND Stack zoveel mogelijk naar een 
 ![thumbnail_IMG_0955](https://github.com/boudewijnbout/lets-jam-webapplicatie/assets/45170095/c9ff24c1-b9ee-494a-9df2-2caa86fc1541)
 ![thumbnail_IMG_0954](https://github.com/boudewijnbout/lets-jam-webapplicatie/assets/45170095/6455b552-2155-4a06-9484-e1cfc0f98671)
 
+<hr>
 
 ### 💻 Figma prototypes
 
@@ -31,7 +32,7 @@ In deze laatste sprint heb ik geprobeerd om FDND Stack zoveel mogelijk naar een 
  
 ## 🔧 Bouwen
 
-### Huisstijl aanpassingen
+### 🏠 Huisstijl aanpassingen
 
 Na de ontwerpfase heb ik samen met een aantal docenten de keuze gemaakt om FDND Stack te gaan maken in de richtlijnen van de FDND huisstijl, omdat FDND Stack natuurlijk een project is wat bij FDND zelf hoort. Het was gelukkig voor mij niet ontzettend veel werk om de eerdere huisstijl te veranderen naar de FDND huisstijl, het was voornamelijk een kwestie van CSS variabelen aanpassen.
 
@@ -75,3 +76,21 @@ En zo in de huisstijl van FDND:
     --border-round-pilled: 2rem;
 }
 ```
+
+Zoals te zien is scheelde dit veel in de complexiteit van de kleuren die gebruikt werden in deze huisstijl. Een ander groot voordeel van deze nieuwe huisstijl is dat door de wijzigingen in de lay-out er nu veel minder componenten nodig waren voor de overzichtspagina. Ik heb in totaal wel meer dan 5 componenten kunnen verwijderen, omdat deze niet in de applicatie werden gebruikt.
+
+<hr>
+
+### 🔑 Inloggen met discord
+
+Dit was in deze sprint voor mij het hoogtepunt op het gebied van nieuwe toevoegingen aan FDND Stack qua functionaliteiten. Tot voorheen was het namelijk niet mogelijk om in te loggen met een discord account. In deze sprint heb ik het mogelijk gemaakt om door middel van custom routes in de applicatie in te loggen met een discord account, super cool!
+
+Om het inloggen werkend te krijgen heb ik een aantal nieuwe routes gemaakt die nodig zijn om een gebruiker te authentiseren via discord. Deze waren als volgt:
+
+- `/auth`
+
+> De functie van deze route is uit het `.env` bestand alle nodige keys ophalen, hierbij een authenticatie URL maken en tot slot de gebruiker doorsturen naar de URL die door deze route is aangemaakt. Deze URL bevatte dan ook de nodige keys om een gebruiker te authenticeren.
+
+- `/callback`
+
+> 
