@@ -1,20 +1,20 @@
-## 🔎 Analyseren
+# 🔎 Analyseren
 
-**📚 Opdracht**
+## 📚 Opdracht
 
 Ik begon met het analyseren van deze opdracht door goed de instructies door te lezen, hierdoor wist ik wat de vereisten voor het afronden van de opdracht waren en kon ik voor mijzelf een beeld scheppen hoe ik deze vereisten kon halen. 
 
 Toen ik eenmaal de basis doelen van de opdracht begreep plande ik een call in met mijn opdrachtgever Joost.
 
-**🔎 Analyse**
+## 🔎 Analyse
 
 In mijn gesprek met Joost hebben wij het samen gehad over de verschillende `user stories` die van belang waren bij het project. Wij hebben samen ook direct een prioritering gegeven aan de verschillende user stories. Dit was voor mij erg prettig, omdat ik hierdoor erg snel doorhad waar de opdracht echt om draaide en hoe de prioriteiten waren verdeeld over de verschillende user stories die bij de opdracht horen. Zo werd tijdens het gesprek tussen Joost en mij al snel duidelijk dat een overzicht van alle vragen uit de FDND Discord server de hoogste prioriteit had. Ook was het erg belangrijk dat gebruikers van de applicatie de verschillende vragen konden zoeken, filteren en sorteren. Dit waren dan ook de belangrijkste user stories en criteria voor de FDND Stack opdracht. Andere zaken zoals dat de applicatie responsive en een bijvoorbeeld een goede performance had waren uiteraard ook belangrijk, maar zijn destijds door Joost en mij niet besproken.
 
 <hr>
 
-## ✏️ Ontwerpen
+# ✏️ Ontwerpen
 
-**✍🏼 Analoge schetsen**
+## ✍🏼 Analoge schetsen
 
 <img width="700" alt="Scherm­afbeelding 2023-01-26 om 20 16 35" src="https://user-images.githubusercontent.com/45170095/214928799-d2043e99-64ba-4faa-9010-06d7a165c783.png">
 
@@ -34,7 +34,7 @@ Overzichtspagina waarop alle vragen te zien zijn. Deze pagina bied ook de mogeli
 
 De verschillen tussen versie een en twee zitten voornamelijk in de drie koloms `lay-out` en de andere manier waarop de vragen worden gepresenteerd. Dit bied de eindgebruiker iets meer informatie over de pagina waarop hij/zij zich bevind.
 
-**💻 Digitale schetsen**
+## 💻 Digitale schetsen
 
 <img width="700" alt="Scherm­afbeelding 2023-01-26 om 20 28 14" src="https://user-images.githubusercontent.com/45170095/214931346-1f403d71-4d49-4678-92eb-3379518021a5.png">
 
@@ -68,20 +68,20 @@ In versie drie lag voor mij de focus voornamelijk op het combineren van elemente
 
 <hr>
 
-## 🔧 Bouwen
+# 🔧 Bouwen
 
 Ik begon met de bouwfase binnen dit project door de git repository te clonen en hierin een basis `SvelteKit` project op te zetten, zodat ik een leeg project had waarin ik kon gaan bouwen aan de hand van de verschillende job stories.
 
 Voordat ik begon met het bouwen van mijn component voegde ik twee css bestanden toe aan mijn project: theme.css en main.css. In het theme bestand plaatste ik alle kleuren die ik in de applicatie meerdere malen zou gaan gebruiken. In het main bestand plaatste ik alle css die voor de hele applicatie gold, op deze manier hoefde ik heel veel css maar een keer te schrijven.
 
-**🙋 Header**
+## 🙋 Header
 Zoals altijd begon ik boven aan de overzichtspagina met het bouwen van de applicatie. Dit hield in dat ik een `header` en een `navigation` component aanmaakte in SvelteKit. Het header component functioneerde voornamelijk als een omliggend element voor het logo van de website en de navigatie links. Nadat ik de header had afgerond begon ik met het bouwen van het navigation component en hierin plaatste ik ook de verschillende navigatie links. Toen ik deze linkjes had toegevoegd en had gestyled sprak importeerde en gebruikte ik het navigation component in het header component.
 
-**🖼️ Hero**
+## 🖼️ Hero
 
 Het maken van de hero stelde niet heel veel voor. Het was een simpele html `section` met daarin tekst. Ik was met dit component dan ook niet lang bezig. Ik heb wel even gepuzzeld met de goede marges vinden, omdat de marges van mijn ontwerp niet direct goed toepasbaar waren op de daadwerkelijke web versie van de applicatie.
 
-**❓ Vragen overzicht**
+## ❓ Vragen overzicht
 
 Het overzicht van alle vragen was voor mij een van de grootste uitdagingen binnen dit project. Dit kwam omdat de gegevens van de vragen uit de `Discord API` moest komen en dit erg veel werk, omdat ik de vragen, categorieën en makers van een vraag allemaal apart uit de API moest halen. Vervolgens moest ik de data allemaal met elkaar vergelijken om de juiste data bij de juiste vragen te krijgen. Dit was erg veel werk, maar is mij achteraf met hulp van Justus en Daan wel gelukt!
 
@@ -99,7 +99,7 @@ threads.map((thread) => {
 });
 ```
 
-** 🔎 Zoekbalk**
+## 🔎 Zoekbalk
 
 Het bouwen van de zoekbalk stelde eerst niet veel voor, maar toen ik de zoekbalk daadwerkelijk werkend moest maken en moest laten werken zonder JavaScript in de browser werd alles erg gecompliceerd. Ik heb een aardig lange tijd zitten puzzelen, maar kon de oplossing die ik nodig had voor de zoekbalk niet vinden. Uiteindelijk heb ik Daan gevraagd om te helpen met het maken van de zoekbalk op de `client-side` en heb ik samen met Cyd de zoekbalk ook op de server werkend gemaakt door middel van `progressive enhancement`. 
 
@@ -130,7 +130,7 @@ export const actions = {
 
 Doordat ik logica heb geschreven die de zoekbalk afhandeling regelt op de client-side en server-side heb ik als het ware meerdere lagen gecreeerd van logica die de zoekbalk kan gebruiken. In iedergeval word altijd de bovenstaande server-side code gebruikt voor de afhandeling van de zoekbalk. Als er client-side JavaScript aanwezig is word de afhandeling overgenomen door de bovenstaande client-side code. Door mijn code op deze manier te schrijven heb ik nu een zoekbalk gemaakt die altijd werkt, ongeacht of JavaScript aan of uit staat.
 
-** ✅ Checkbox filter**
+## ✅ Checkbox filter
 
 Dit was ook een functionaliteit die ik erg lastig vond om te maken. Bij deze functionaliteit heb ik direct Daan om hulp gevraagd, omdat ik echt geen idee had hoe ik een taak als deze op moest lossen. Samen met Daan hebben wij de code geschreven die de waardes van de geselecteerde checkboxes ophaalt en in een store stopt, zodat deze later gebruikt kan worden om de vragen te filteren.
 
