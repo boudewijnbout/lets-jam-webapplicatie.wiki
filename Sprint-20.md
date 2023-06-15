@@ -186,7 +186,7 @@ Het bouwen van de detailpagina deze sprint was niet ontzettend moeilijk. Ik maak
 
 Zie hier de code van de detailpagina:
 
-```js
+```html
 <script>
     import ThreadCard from "../../../lib/components/detail/ThreadCard.svelte";
     import ReactionCard from "../../../lib/components/detail/ReactionCard.svelte";
