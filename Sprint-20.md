@@ -1,3 +1,3 @@
 ## 🔎 Analyseren
 
-In deze laatste sprint heb ik geprobeerd om FDND Stack zoveel mogelijk naar een echt werkend product te brengen. Om dit te bereiken heb ik verschillende functionaliteiten toegevoegd en heb ik het project zo netjes mogelijk gemaakt kwa code.
+In deze laatste sprint heb ik geprobeerd om FDND Stack zoveel mogelijk naar een echt werkend product te brengen. Om dit te bereiken heb ik verschillende functionaliteiten toegevoegd. Zo heb ik bijvoorbeeld de applicatie een nieuwe look en feel gegeven, heb ik een detailpagina voor een vraag toegevoegd, heb ik de lay-out van de vragen op de overzichtspagina veranderd en heb ik mijn code zo netjes mogelijk gemaakt, zodat er eventueel later iemand anders aan verder zou kunnen gaan werken.
