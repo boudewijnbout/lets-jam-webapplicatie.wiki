@@ -31,4 +31,47 @@ In deze laatste sprint heb ik geprobeerd om FDND Stack zoveel mogelijk naar een 
  
 ## 🔧 Bouwen
 
+### Huisstijl aanpassingen
 
+Na de ontwerpfase heb ik samen met een aantal docenten de keuze gemaakt om FDND Stack te gaan maken in de richtlijnen van de FDND huisstijl, omdat FDND Stack natuurlijk een project is wat bij FDND zelf hoort. Het was gelukkig voor mij niet ontzettend veel werk om de eerdere huisstijl te veranderen naar de FDND huisstijl, het was voornamelijk een kwestie van CSS variabelen aanpassen.
+
+Zo stonden mijn CSS variabelen er in de oude stijl bij:
+
+```css
+/*--------------------------------------------------------------
+# Variables
+--------------------------------------------------------------*/
+:root {
+    --element-primary: #5864F2;
+    --element-primary-action: #4751c4;
+    --element-secondary: #F4F4F5;
+    --element-border: #E5E5E5;
+    --element-border-dark: #E2E2E2;
+    --element-white: #FFFFFF;
+
+    --text-primary: #051D26;
+    --text-secondary:#707070;
+    --text-special: #4751c4;
+    --text-white: #FFFFFF;
+}
+```
+
+En zo in de huisstijl van FDND:
+
+```css
+/*--------------------------------------------------------------
+# Variables
+--------------------------------------------------------------*/
+:root {
+
+    /* Colors */
+    --blue: #050542;
+    --green: #66e5bf;
+    --purple: #a675f5;
+    --white: #ffffff;
+
+    /* Borders */
+    --border-round: 10px;
+    --border-round-pilled: 2rem;
+}
+```
